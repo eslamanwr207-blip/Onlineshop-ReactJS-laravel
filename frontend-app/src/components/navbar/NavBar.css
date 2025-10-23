@@ -1,0 +1,10 @@
+.transition-navbar {
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .navbar-expanded {
+    padding: 20px 0; /* زيادة الحجم عند الفتح */
+    min-height: 80px;
+    text-align: right;
+  }
+  
